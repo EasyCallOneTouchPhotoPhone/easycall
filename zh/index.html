@@ -480,13 +480,24 @@
                 max-width: 100%;
             }
 
+            .language-nav {
+                padding: 10px 0;
+            }
+
             .language-nav .container {
-                gap: 10px;
+                gap: 4px;
+                padding: 0 8px;
             }
 
             .language-nav a {
-                font-size: 1em;
-                padding: 8px 12px;
+                font-size: 0.9em;
+                padding: 6px 8px;
+                gap: 5px;
+            }
+
+            .flag {
+                width: 26px;
+                height: 19px;
             }
 
             .why-story {
@@ -499,19 +510,40 @@
                 margin: 0 auto;
             }
         }
+
+        /* Selector de idiomas: solo banderas en pantallas muy pequeñas */
+        @media (max-width: 480px) {
+            .language-nav .container {
+                gap: 2px;
+                padding: 0 4px;
+            }
+
+            .language-nav a {
+                padding: 6px;
+            }
+
+            .language-nav a .lang-name {
+                position: absolute;
+                width: 1px;
+                height: 1px;
+                overflow: hidden;
+                clip: rect(0 0 0 0);
+                white-space: nowrap;
+            }
+        }
     </style>
 </head>
 <body>
     <nav class="language-nav">
         <div class="container">
-            <a href="../index.html"><img src="../images/flags/flag-es.png" alt="ES" class="flag"> Español</a>
-            <a href="../eu/index.html"><img src="../images/flags/flag-eu.png" alt="EU" class="flag"> Euskera</a>
-            <a href="../en/index.html"><img src="../images/flags/flag-gb.png" alt="EN" class="flag"> English</a>
-            <a href="../pt/index.html"><img src="../images/flags/flag-pt.png" alt="PT" class="flag"> Português</a>
-            <a href="../de/index.html"><img src="../images/flags/flag-de.png" alt="DE" class="flag"> Deutsch</a>
-            <a href="../fr/index.html"><img src="../images/flags/flag-fr.png" alt="FR" class="flag"> Français</a>
-            <a href="index.html" class="active"><img src="../images/flags/flag-cn.png" alt="ZH" class="flag"> 中文</a>
-            <a href="../ja/index.html"><img src="../images/flags/flag-jp.png" alt="JP" class="flag"> 日本語</a>
+            <a href="../index.html"><img src="../images/flags/flag-es.png" alt="ES" class="flag"><span class="lang-name">Español</span></a>
+            <a href="../eu/index.html"><img src="../images/flags/flag-eu.png" alt="EU" class="flag"><span class="lang-name">Euskera</span></a>
+            <a href="../en/index.html"><img src="../images/flags/flag-gb.png" alt="EN" class="flag"><span class="lang-name">English</span></a>
+            <a href="../pt/index.html"><img src="../images/flags/flag-pt.png" alt="PT" class="flag"><span class="lang-name">Português</span></a>
+            <a href="../de/index.html"><img src="../images/flags/flag-de.png" alt="DE" class="flag"><span class="lang-name">Deutsch</span></a>
+            <a href="../fr/index.html"><img src="../images/flags/flag-fr.png" alt="FR" class="flag"><span class="lang-name">Français</span></a>
+            <a href="index.html" class="active"><img src="../images/flags/flag-cn.png" alt="ZH" class="flag"><span class="lang-name">中文</span></a>
+            <a href="../ja/index.html"><img src="../images/flags/flag-jp.png" alt="JP" class="flag"><span class="lang-name">日本語</span></a>
         </div>
     </nav>
 
