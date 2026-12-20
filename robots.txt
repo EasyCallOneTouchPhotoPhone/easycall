@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://easycallonetouchphotophone.github.io/easycall/sitemap.xml
