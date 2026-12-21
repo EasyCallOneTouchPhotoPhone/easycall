@@ -1,28 +1,84 @@
 {
   "latest": {
     "es": {
-      "etiqueta": "Entidad de la semana",
-      "titulo": "OFECUM, la asociación de mayores de Granada con más de 25 años de actividad",
-      "resumen": "Una asociación de voluntariado que mantiene activas a más de 400 personas mayores con deporte, cultura, talleres y viajes.",
+      "etiqueta": "Actualidad",
+      "titulo": "Navidad: cómo acompañar a un familiar mayor aunque vivas lejos",
+      "resumen": "Cinco gestos pequeños que funcionan: calidad de contacto, no cantidad de tecnología.",
       "fecha": "21 de diciembre de 2026",
-      "archivo": "ofecum-granada-mayores-activos.html"
+      "archivo": "navidad-acompanar-familiar-mayor-a-distancia.html"
     },
     "en": {
-      "etiqueta": "Organization of the week",
-      "titulo": "OFECUM: the Granada seniors' association with over 25 years of activity",
-      "resumen": "A volunteer-run association that keeps more than 400 older people active through sport, culture, workshops and trips.",
+      "etiqueta": "News",
+      "titulo": "Christmas: how to stay close to an older relative even when you live far away",
+      "resumen": "Five small gestures that work: quality of contact, not quantity of technology.",
       "fecha": "December 21, 2026",
-      "archivo": "ofecum-granada-active-seniors.html"
+      "archivo": "christmas-staying-close-to-an-older-relative.html"
     }
   },
   "paginas": [
-    { "archivo": "index.html",    "idioma_articulo": "es", "prefijo": "blog/",        "encabezado": "Del blog",       "ver_todo": "Ver todo el blog",        "nota": "" },
-    { "archivo": "eu/index.html", "idioma_articulo": "es", "prefijo": "../blog/",     "encabezado": "Blogetik",       "ver_todo": "Ikusi blog osoa",         "nota": "Artikuluak gaztelaniaz" },
-    { "archivo": "pt/index.html", "idioma_articulo": "es", "prefijo": "../blog/",     "encabezado": "Do blog",        "ver_todo": "Ver todo o blog",         "nota": "Artigos em espanhol" },
-    { "archivo": "en/index.html", "idioma_articulo": "en", "prefijo": "../blog/en/",  "encabezado": "From the blog",  "ver_todo": "See the whole blog",      "nota": "" },
-    { "archivo": "de/index.html", "idioma_articulo": "en", "prefijo": "../blog/en/",  "encabezado": "Aus dem Blog",   "ver_todo": "Den ganzen Blog ansehen", "nota": "Artikel auf Englisch" },
-    { "archivo": "fr/index.html", "idioma_articulo": "en", "prefijo": "../blog/en/",  "encabezado": "Du blog",        "ver_todo": "Voir tout le blog",       "nota": "Articles en anglais" },
-    { "archivo": "ja/index.html", "idioma_articulo": "en", "prefijo": "../blog/en/",  "encabezado": "ブログより",       "ver_todo": "ブログをすべて見る",           "nota": "記事は英語です" },
-    { "archivo": "zh/index.html", "idioma_articulo": "en", "prefijo": "../blog/en/",  "encabezado": "来自博客",         "ver_todo": "查看全部博客",               "nota": "文章为英文" }
+    {
+      "archivo": "index.html",
+      "idioma_articulo": "es",
+      "prefijo": "blog/",
+      "encabezado": "Del blog",
+      "ver_todo": "Ver todo el blog",
+      "nota": ""
+    },
+    {
+      "archivo": "eu/index.html",
+      "idioma_articulo": "es",
+      "prefijo": "../blog/",
+      "encabezado": "Blogetik",
+      "ver_todo": "Ikusi blog osoa",
+      "nota": "Artikuluak gaztelaniaz"
+    },
+    {
+      "archivo": "pt/index.html",
+      "idioma_articulo": "es",
+      "prefijo": "../blog/",
+      "encabezado": "Do blog",
+      "ver_todo": "Ver todo o blog",
+      "nota": "Artigos em espanhol"
+    },
+    {
+      "archivo": "en/index.html",
+      "idioma_articulo": "en",
+      "prefijo": "../blog/en/",
+      "encabezado": "From the blog",
+      "ver_todo": "See the whole blog",
+      "nota": ""
+    },
+    {
+      "archivo": "de/index.html",
+      "idioma_articulo": "en",
+      "prefijo": "../blog/en/",
+      "encabezado": "Aus dem Blog",
+      "ver_todo": "Den ganzen Blog ansehen",
+      "nota": "Artikel auf Englisch"
+    },
+    {
+      "archivo": "fr/index.html",
+      "idioma_articulo": "en",
+      "prefijo": "../blog/en/",
+      "encabezado": "Du blog",
+      "ver_todo": "Voir tout le blog",
+      "nota": "Articles en anglais"
+    },
+    {
+      "archivo": "ja/index.html",
+      "idioma_articulo": "en",
+      "prefijo": "../blog/en/",
+      "encabezado": "ブログより",
+      "ver_todo": "ブログをすべて見る",
+      "nota": "記事は英語です"
+    },
+    {
+      "archivo": "zh/index.html",
+      "idioma_articulo": "en",
+      "prefijo": "../blog/en/",
+      "encabezado": "来自博客",
+      "ver_todo": "查看全部博客",
+      "nota": "文章为英文"
+    }
   ]
 }
