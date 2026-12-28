@@ -1,18 +1,18 @@
 {
   "latest": {
     "es": {
-      "etiqueta": "Actualidad",
-      "titulo": "Navidad: cómo acompañar a un familiar mayor aunque vivas lejos",
-      "resumen": "Cinco gestos pequeños que funcionan: calidad de contacto, no cantidad de tecnología.",
-      "fecha": "21 de diciembre de 2026",
-      "archivo": "navidad-acompanar-familiar-mayor-a-distancia.html"
+      "etiqueta": "Guía",
+      "titulo": "Cómo configurar un móvil Android fácil para una persona mayor",
+      "resumen": "Cinco ajustes sencillos para que un móvil Android sea cómodo y seguro, sin comprar nada nuevo.",
+      "fecha": "28 de diciembre de 2026",
+      "archivo": "guia-configurar-movil-android-facil-persona-mayor.html"
     },
     "en": {
-      "etiqueta": "News",
-      "titulo": "Christmas: how to stay close to an older relative even when you live far away",
-      "resumen": "Five small gestures that work: quality of contact, not quantity of technology.",
-      "fecha": "December 21, 2026",
-      "archivo": "christmas-staying-close-to-an-older-relative.html"
+      "etiqueta": "Guide",
+      "titulo": "How to set up an easy Android phone for an older person",
+      "resumen": "Five simple settings to make an Android phone comfortable and safe, without buying anything new.",
+      "fecha": "December 28, 2026",
+      "archivo": "easy-android-phone-setup-for-an-older-person.html"
     }
   },
   "paginas": [
