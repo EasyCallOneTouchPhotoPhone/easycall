@@ -11,7 +11,7 @@ Las portadas muestran: español para es, eu y pt; inglés para en, de, fr, ja y 
 ## Archivos
 - `blog/` y `blog/en/` : `blog.css` (compartido, en `blog/`), `index.html` y un `.html` por artículo.
 - Plantillas de referencia: `blog/ofecum-granada-mayores-activos.html` (es) y `blog/en/ofecum-granada-active-seniors.html` (en). Copiar estructura, CSS, canonical, og, hreflang y JSON-LD. Cada versión enlaza a la otra (`hreflang` en el `<head>` y enlace "English"/"Español" en la barra superior).
-- `blog-datos/entidades-autorizadas.csv` : entidades que han confirmado datos y no son baja. Única fuente para reseñas.
+- `blog-datos/entidades-autorizadas.csv` : está en el repositorio privado `EasyCallOneTouchPhotoPhone/easycall-blog-datos`, no en este. Entidades que han confirmado datos y no son baja. Única fuente para reseñas. No copiar el fichero a este repositorio, que es público.
 - `blog-datos/registro-publicaciones.csv` : lo ya publicado (una fila por idioma).
 - `blog-datos/bloques-portada.json` : datos del último artículo que se muestra en las 8 portadas (campo `latest.es` y `latest.en`) y textos fijos por idioma.
 - `blog-datos/actualizar_portadas.py` : actualiza el bloque "Del blog" en las 8 portadas.
@@ -42,7 +42,7 @@ Si el formato es reseña y no hay entidad con `estado` pendiente, publicar una G
 4. Añadir las dos URLs a `sitemap.xml`; añadir dos filas a `blog-datos/registro-publicaciones.csv`; si es reseña, marcar la entidad como "publicada <fecha>" en `entidades-autorizadas.csv`.
 5. Editar `blog-datos/bloques-portada.json`: sustituir `latest.es` y `latest.en` (etiqueta, titulo, resumen, fecha, archivo) por los del nuevo artículo (fecha en texto: "28 de diciembre de 2026" / "December 28, 2026"). Después ejecutar desde la raíz del repo: `python3 -I blog-datos/actualizar_portadas.py`. Debe imprimir `OK` ocho veces. No editar a mano los bloques de las portadas.
 6. Comprobar enlaces relativos y que el HTML cierra bien.
-7. Commit con mensaje `Blog: <título>` y push a `main`.
+7. Commit con mensaje `Blog: <título>` y push a `main`. Si se ha marcado una entidad, commit `Publicada: <id>` y push a `main` también en `easycall-blog-datos`.
 8. Resumen breve de lo publicado.
 
 ## Bajas
